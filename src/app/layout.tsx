@@ -30,6 +30,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="id" suppressHydrationWarning>
+      <head>
+        <meta name="facebook-domain-verification" content="5so3dpxpi3efwk3ygxgi3jvibftv5f" />
+      </head>
       <body className={`${poppins.className} antialiased`}>
         <ThemeProvider
           attribute="class"
